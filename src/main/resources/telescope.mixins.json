@@ -6,6 +6,9 @@
     "mixins": [
     ],
     "client": [
+        "EntityMixin",
+        "MouseHandlerMixin",
+        "ZoomFovMixin"
     ],
     "injectors": {
         "defaultRequire": 1
