@@ -332,14 +332,24 @@ class ZoomTest {
 
         keyAt(true, 0);
 
-        assertEquals(4.0, zoom.entityDistanceScale(), PRECISION);
+        assertEquals(4.0, zoom.entityViewScale(1.0), PRECISION);
     }
 
     @Test
     void farSightLeavesEntityDistanceAloneWithoutZoom() {
         keyAt(false, 0);
 
-        assertEquals(1.0, zoom.entityDistanceScale(), PRECISION);
+        assertEquals(1.0, zoom.entityViewScale(1.0), PRECISION);
+    }
+
+    @Test
+    void farSightStopsAtTheFarthestDistanceVanillaAllows() {
+        instantAnimations();
+
+        keyAt(true, 0);
+
+        assertEquals(12.5, zoom.entityViewScale(5.0), PRECISION);
+        assertEquals(20.0, zoom.entityViewScale(20.0), PRECISION);
     }
 
     private void instantAnimations() {

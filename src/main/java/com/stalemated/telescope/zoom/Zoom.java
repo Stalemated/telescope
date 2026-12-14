@@ -11,6 +11,7 @@ public final class Zoom {
     private static final double NO_ZOOM = 1.0;
     private static final double MIN_FOCUSED_MAGNIFICATION = 1.5;
     private static final double NANOS_PER_SECOND = 1_000_000_000.0;
+    private static final double FARTHEST_VANILLA_VIEW_SCALE = 12.5;
 
     private final Supplier<TelescopeConfig> config;
     private final Supplier<OptionalDouble> targetDistance;
@@ -86,8 +87,10 @@ public final class Zoom {
         return zoomed && config.get().cinematicCamera;
     }
 
-    public double entityDistanceScale() {
-        return config.get().farSight ? magnification() : NO_ZOOM;
+    public double entityViewScale(double vanillaViewScale) {
+        if (!config.get().farSight) return vanillaViewScale;
+
+        return Math.max(vanillaViewScale, Math.min(vanillaViewScale * magnification(), FARTHEST_VANILLA_VIEW_SCALE));
     }
 
     private void press(TelescopeConfig settings) {
