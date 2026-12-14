@@ -42,4 +42,4 @@ stonecutter {
     }
 }
 
-rootProject.name = "template-mod"
+rootProject.name = "telescope"

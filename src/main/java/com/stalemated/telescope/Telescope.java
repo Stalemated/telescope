@@ -1,6 +1,6 @@
-package com.stalemated.templatemod;
+package com.stalemated.telescope;
 
-import com.stalemated.templatemod.config.TemplateModConfigRegistry;
+import com.stalemated.telescope.config.TelescopeConfigRegistry;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -16,12 +16,12 @@ import net.neoforged.fml.common.Mod;
 *///?}
 
 //? if forge || neoforge {
-/*@Mod(TemplateMod.MOD_ID)
+/*@Mod(Telescope.MOD_ID)
 *///?}
-public final class TemplateMod //? if fabric
+public final class Telescope //? if fabric
 implements ModInitializer
 {
-    public static final String MOD_ID = "template_mod";
+    public static final String MOD_ID = "telescope";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
 
     //? if fabric {
@@ -30,18 +30,18 @@ implements ModInitializer
         init();
     }
     //?} elif forge {
-    /*public TemplateMod() {
+    /*public Telescope() {
         init();
-        if (FMLEnvironment.dist == Dist.CLIENT) TemplateModClient.init();
+        if (FMLEnvironment.dist == Dist.CLIENT) TelescopeClient.init();
     }
     *///?} elif neoforge {
-    /*public TemplateMod(Dist dist) {
+    /*public Telescope(Dist dist) {
         init();
-        if (dist == Dist.CLIENT) TemplateModClient.init();
+        if (dist == Dist.CLIENT) TelescopeClient.init();
     }
     *///?}
 
     private static void init() {
-        TemplateModConfigRegistry.register();
+        TelescopeConfigRegistry.register();
     }
 }

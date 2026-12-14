@@ -1,4 +1,4 @@
-package com.stalemated.templatemod.config;
+package com.stalemated.telescope.config;
 
 import com.stalemated.lib.config.annotation.Comment;
 import com.stalemated.lib.config.annotation.EnabledIf;
@@ -7,7 +7,7 @@ import com.stalemated.lib.config.annotation.Sync;
 import com.stalemated.lib.config.network.SyncMode;
 
 @Sync(SyncMode.OVERRIDE_CLIENT)
-public class TemplateModConfig {
+public class TelescopeConfig {
     @Comment("Turns the mod on or off")
     public boolean enabled = true;
 

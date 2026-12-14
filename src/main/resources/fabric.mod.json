@@ -16,10 +16,10 @@
     "environment": "${environment}",
     "entrypoints": {
         "main": [
-            "com.stalemated.templatemod.TemplateMod"
+            "com.stalemated.telescope.Telescope"
         ],
         "client": [
-            "com.stalemated.templatemod.TemplateModClient"
+            "com.stalemated.telescope.TelescopeClient"
         ]
     },
     "depends": {

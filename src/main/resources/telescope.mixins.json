@@ -1,6 +1,6 @@
 {
     "required": true,
-    "package": "com.stalemated.templatemod.mixin",
+    "package": "com.stalemated.telescope.mixin",
     "compatibilityLevel": "${mixin_compatibility}",
     "minVersion": "0.8",
     "mixins": [

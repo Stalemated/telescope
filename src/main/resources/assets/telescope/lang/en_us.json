@@ -1,0 +1,8 @@
+{
+    "telescope.config.title": "Telescope",
+    "telescope.category.general": "General",
+    "telescope.option.enabled": "Enabled",
+    "telescope.option.enabled.desc": "Turns the mod on or off.",
+    "telescope.option.repeats": "Repeats",
+    "telescope.option.repeats.desc": "How many times the effect repeats."
+}
