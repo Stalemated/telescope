@@ -15,9 +15,6 @@
     "icon": "assets/${id}/icon.png",
     "environment": "${environment}",
     "entrypoints": {
-        "main": [
-            "com.stalemated.telescope.Telescope"
-        ],
         "client": [
             "com.stalemated.telescope.TelescopeClient"
         ]

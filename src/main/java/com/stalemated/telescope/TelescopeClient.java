@@ -1,6 +1,7 @@
 package com.stalemated.telescope;
 
 import com.stalemated.lib.client.SLibConfigScreens;
+import com.stalemated.telescope.config.TelescopeConfigRegistry;
 import com.stalemated.telescope.config.TelescopeConfigScreen;
 
 //? if fabric
@@ -20,6 +21,7 @@ implements ClientModInitializer
     *///?}
 
     static void init() {
+        TelescopeConfigRegistry.register();
         SLibConfigScreens.register(Telescope.MOD_ID, () -> TelescopeConfigScreen::create);
     }
 }
