@@ -123,7 +123,7 @@ class ZoomTest {
     }
 
     @Test
-    void scrollNeverPassesTheMaximumOrGoesBelowOne() {
+    void scrollStaysBetweenTheSmallestZoomAndTheMaximum() {
         instantAnimations();
         keyAt(true, 0);
 
@@ -132,7 +132,7 @@ class ZoomTest {
         zoom.scroll(-100.0, millis(20));
 
         assertEquals(20.0, highest, PRECISION);
-        assertEquals(1.0, zoom.magnification(), PRECISION);
+        assertEquals(1.5, zoom.magnification(), PRECISION);
     }
 
     @Test
@@ -151,6 +151,19 @@ class ZoomTest {
 
         assertEquals(4.0, forgotten, PRECISION);
         assertEquals(5.0, zoom.magnification(), PRECISION);
+    }
+
+    @Test
+    void aNewWorldStartsTheZoomAtTheZoomAmount() {
+        instantAnimations();
+        keyAt(true, 0);
+        zoom.scroll(1.0, millis(10));
+
+        zoom.reset();
+        keyAt(false, 20);
+        keyAt(true, 30);
+
+        assertEquals(4.0, zoom.magnification(), PRECISION);
     }
 
     @Test

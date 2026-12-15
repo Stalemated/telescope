@@ -9,7 +9,7 @@ import java.util.function.Supplier;
 
 public final class Zoom {
     private static final double NO_ZOOM = 1.0;
-    private static final double MIN_FOCUSED_MAGNIFICATION = 1.5;
+    private static final double MIN_ZOOM = 1.5;
     private static final double NANOS_PER_SECOND = 1_000_000_000.0;
     private static final double FARTHEST_VANILLA_VIEW_SCALE = 12.5;
 
@@ -46,7 +46,7 @@ public final class Zoom {
 
         this.now = now;
         double ceiling = Math.max(settings.maxZoom, settings.zoomAmount);
-        double scrolled = MathUtils.clamp(target * Math.pow(1.0 + settings.scrollStep / 100.0, steps), NO_ZOOM, ceiling);
+        double scrolled = MathUtils.clamp(target * Math.pow(1.0 + settings.scrollStep / 100.0, steps), MIN_ZOOM, ceiling);
         Easing easing = scrolled >= magnification() ? settings.zoomInEasing : settings.zoomOutEasing;
         target = scrolled;
         scrolledMagnification = OptionalDouble.of(scrolled);
@@ -118,7 +118,7 @@ public final class Zoom {
 
     private double startingMagnification(TelescopeConfig settings) {
         if (settings.autoFocus) return focusedMagnification(settings);
-        if (settings.scrollZoom && scrolledMagnification.isPresent()) return scrolledMagnification.getAsDouble();
+        if (settings.scrollZoom && settings.rememberScrollZoom && scrolledMagnification.isPresent()) return scrolledMagnification.getAsDouble();
         return settings.zoomAmount;
     }
 
@@ -126,7 +126,7 @@ public final class Zoom {
         OptionalDouble distance = targetDistance.get();
         if (distance.isEmpty()) return settings.zoomAmount;
 
-        return MathUtils.clamp(distance.getAsDouble() / settings.focusDistance, MIN_FOCUSED_MAGNIFICATION, settings.maxZoom);
+        return MathUtils.clamp(distance.getAsDouble() / settings.focusDistance, MIN_ZOOM, settings.maxZoom);
     }
 
     private void animateTo(double destination, double seconds, Easing easing) {
