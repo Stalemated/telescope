@@ -3,6 +3,7 @@ package com.stalemated.telescope.client;
 import com.stalemated.telescope.config.TelescopeConfigRegistry;
 import com.stalemated.telescope.zoom.Zoom;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.Options;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.player.LocalPlayer;
 
@@ -22,7 +23,9 @@ public final class ZoomCamera {
         return ZOOM.worldFov(vanillaFov);
     }
 
-    public static boolean scroll(double steps) {
+    public static boolean scroll(double vertical) {
+        Options options = Minecraft.getInstance().options;
+        double steps = (options.discreteMouseScroll().get() ? Math.signum(vertical) : vertical) * options.mouseWheelSensitivity().get();
         return ZOOM.scroll(steps, System.nanoTime());
     }
 
