@@ -19,6 +19,9 @@ deps.log4j = "2.19.0"
 deps.slib = "4.1.1"
 deps.jankson = "1.2.3"
 
+dev.xaeros_minimap = false
+dev.simplyswords = false
+
 publish.modrinth_id = ""
 publish.curseforge_id = ""
 publish.type = "stable"
@@ -37,11 +40,21 @@ mod.mc_releases = ["1.20", "1.20.1", "1.20.2", "1.20.3", "1.20.4"]
 mod.mc_compat = ">=1.20 <=1.20.4"
 deps.fabric_api = "0.92.2+1.20.1"
 deps.modmenu = "7.2.2"
+deps.xaeros_minimap = "maven.modrinth:xaeros-minimap:PTqhBV8t"
+deps.simplyswords = "maven.modrinth:simply-swords:Tq7tcDiO"
+deps.architectury = "maven.modrinth:architectury-api:WbL7MStR"
+deps.fzzy_config = "maven.modrinth:fzzy-config:qkBkQTfU"
+deps.fabric_language_kotlin = "maven.modrinth:fabric-language-kotlin:ViT4gucI"
+deps.simply_tooltips = "maven.modrinth:simply-tooltips:3blOqCAH"
+runtime.xaeros_minimap = ["xaeros_minimap"]
+runtime.simplyswords = ["simplyswords", "architectury", "fzzy_config", "fabric_language_kotlin", "simply_tooltips"]
 
 [forge."1.20.1"]
 mod.mc_compat = "[1.20, 1.20.1]"
 deps.forge_loader = "1.20.1-47.4.10"
 deps.mixinextras = "0.5.5"
+deps.xaeros_minimap = "maven.modrinth:xaeros-minimap:dB6E0CY9"
+runtime.xaeros_minimap = ["xaeros_minimap"]
 
 
 ["1.20.4"]
@@ -83,10 +96,26 @@ deps.yacl = "3.8.1+1.21.1"
 mod.mc_compat = ">=1.21 <=1.21.1"
 deps.fabric_api = "0.116.17+1.21.1"
 deps.modmenu = "11.0.5"
+deps.xaeros_minimap = "maven.modrinth:xaeros-minimap:W4dcLcUs"
+deps.simplyswords = "maven.modrinth:simply-swords:3uFjo0ii"
+deps.architectury = "maven.modrinth:architectury-api:WklfM1A0"
+deps.fzzy_config = "maven.modrinth:fzzy-config:zFccjYag"
+deps.fabric_language_kotlin = "maven.modrinth:fabric-language-kotlin:5gm6MHc3"
+deps.simply_tooltips = "maven.modrinth:simply-tooltips:JNwqmYnu"
+runtime.xaeros_minimap = ["xaeros_minimap"]
+runtime.simplyswords = ["simplyswords", "architectury", "fzzy_config", "fabric_language_kotlin", "simply_tooltips"]
 
 [neoforge."1.21.1"]
 mod.mc_compat = "[1.21, 1.21.1]"
 deps.neo_loader = "21.1.251"
+deps.xaeros_minimap = "maven.modrinth:xaeros-minimap:irjR7dHk"
+deps.simplyswords = "maven.modrinth:simply-swords:nS0Yahr5"
+deps.architectury = "maven.modrinth:architectury-api:xGfBrBzj"
+deps.fzzy_config = "maven.modrinth:fzzy-config:jRuOkBAG"
+deps.kotlin_for_forge = "maven.modrinth:kotlin-for-forge:9ZlVvei8"
+deps.simply_tooltips = "maven.modrinth:simply-tooltips:Zb6dytvm"
+runtime.xaeros_minimap = ["xaeros_minimap"]
+runtime.simplyswords = ["simplyswords", "architectury", "fzzy_config", "kotlin_for_forge", "simply_tooltips"]
 
 
 ["1.21.3"]
@@ -226,9 +255,13 @@ mod.mc_compat = "~26.3"
 deps.fabric_api = "0.161.0+26.3"
 deps.fabric_loader = "0.19.5"
 deps.modmenu = "21.0.0"
+deps.xaeros_minimap = "maven.modrinth:xaeros-minimap:nlWMQvIZ"
+runtime.xaeros_minimap = ["xaeros_minimap"]
 
 [neoforge."26.3"]
 mod.mc_compat = "[26.3, 26.4)"
 deps.neo_loader = "26.3.0.13-beta"
+deps.xaeros_minimap = "maven.modrinth:xaeros-minimap:i4pchAk0"
+runtime.xaeros_minimap = ["xaeros_minimap"]
 
 
