@@ -1,7 +1,6 @@
 package com.stalemated.telescope.zoom;
 
 import com.stalemated.lib.util.math.Easing;
-import com.stalemated.lib.util.math.MathUtils;
 
 record ZoomTransition(double from, double to, long start, long duration, Easing easing) {
     static ZoomTransition still(double magnification) {
@@ -12,7 +11,6 @@ record ZoomTransition(double from, double to, long start, long duration, Easing 
         long elapsed = now - start;
         if (duration <= 0 || elapsed >= duration) return to;
 
-        double progress = MathUtils.clamp((double) elapsed / duration, 0.0, 1.0);
-        return from * Math.pow(to / from, easing.apply(progress));
+        return from * Math.pow(to / from, easing.apply((double) elapsed / duration));
     }
 }
