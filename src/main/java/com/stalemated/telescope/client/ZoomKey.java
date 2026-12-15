@@ -11,9 +11,9 @@ import com.stalemated.telescope.Telescope;
 public final class ZoomKey {
     //? if >=1.21.9 {
     /*private static final KeyMapping.Category CATEGORY = KeyMapping.Category.register(ResourceIds.of(Telescope.MOD_ID, Telescope.MOD_ID));
-    public static final KeyMapping ZOOM = new KeyMapping("key.telescope.zoom", InputConstants.KEY_C, CATEGORY);
+    public static final KeyMapping ZOOM = new KeyMapping("key.telescope.zoom", InputConstants.KEY_Z, CATEGORY);
     *///?} else {
-    public static final KeyMapping ZOOM = new KeyMapping("key.telescope.zoom", InputConstants.KEY_C, "key.category.telescope.telescope");
+    public static final KeyMapping ZOOM = new KeyMapping("key.telescope.zoom", InputConstants.KEY_Z, "key.category.telescope.telescope");
     //?}
 
     private ZoomKey() {
