@@ -39,6 +39,7 @@ class ZoomTest {
 
     @Test
     void releasingMidwayZoomsOutFromTheCurrentMagnification() {
+        config.zoomMode = ZoomMode.HOLD;
         config.zoomInEasing = Easing.LINEAR;
         config.zoomOutEasing = Easing.LINEAR;
 
@@ -137,6 +138,8 @@ class ZoomTest {
 
     @Test
     void theScrollLevelIsForgottenOnReleaseUnlessRemembered() {
+        config.zoomMode = ZoomMode.HOLD;
+        config.autoFocus = false;
         instantAnimations();
         keyAt(true, 0);
         zoom.scroll(1.0, millis(10));

@@ -6,7 +6,7 @@ Client side only.
 
 ## Features
 
-- **Zoom Key:** `C` by default (you can change it in the controls, under Telescope). Hold it to zoom, press it to toggle the zoom, or tap it to keep the zoom on and hold it for a quick look.
+- **Zoom Key:** `Z` by default (you can change it in the controls, under Telescope). Hold it for a quick look, or tap it to keep the zoom on until you press it again. It can also be set to only hold or only toggle. A lot of mods, and for example, Xaero's Minimap, uses `Z` as a default key, so change one of the two if you have a mod like that installed.
 - **Scroll to Zoom:** While zoomed, scroll to zoom further in or out instead of changing the hotbar slot.
 - **Smooth Zoom:** Zooming in and zooming out each have their own speed and animation style.
 - **Auto Focus:** Zooms in more on things far away and less on things up close, based on what you're looking at.
@@ -20,15 +20,15 @@ The config file is `config/telescope.json5`. With [YACL](https://github.com/isXa
 
 | Key                    | Default            | Meaning                                                                                               |
 |------------------------|--------------------|-------------------------------------------------------------------------------------------------------|
-| `zoomMode`             | `"HOLD"`           | `"HOLD"`, `"TOGGLE"` or `"TAP_OR_HOLD"`                                                               |
-| `zoomAmount`           | `4.0`              | How many times closer the zoom gets (1.5-50)                                                          |
+| `zoomMode`             | `"TAP_OR_HOLD"`    | `"HOLD"`, `"TOGGLE"` or `"TAP_OR_HOLD"`                                                               |
+| `zoomAmount`           | `4.0`              | How many times closer the zoom gets (1.5-50). With Auto Focus, only used with nothing in sight        |
 | `maxZoom`              | `20.0`             | The most you can zoom with the scroll wheel or Auto Focus (2-100)                                     |
-| `autoFocus`            | `false`            | Zooms in more on things far away and less on things up close                                          |
+| `autoFocus`            | `true`             | Zooms in more on things far away and less on things up close                                          |
 | `focusDistance`        | `8.0`              | With Auto Focus, how many blocks away the target looks after zooming (2-32)                           |
 | `zoomHand`             | `false`            | Zooms your hand and held item too                                                                     |
 | `scrollZoom`           | `true`             | While zoomed, scrolling zooms instead of changing the hotbar slot                                     |
 | `scrollStep`           | `25`               | How much each scroll zooms, in percent (5-100)                                                        |
-| `rememberScrollZoom`   | `false`            | The next zoom starts where your last scroll left it                                                   |
+| `rememberScrollZoom`   | `false`            | The next zoom starts where your last scroll left it. Auto Focus ignores it                            |
 | `zoomInTime`           | `0.25`             | How many seconds zooming in takes (0-3)                                                               |
 | `zoomInEasing`         | `"EASE_OUT_CUBIC"` | Animation style for zooming in                                                                        |
 | `zoomOutTime`          | `0.2`              | How many seconds zooming out takes (0-3)                                                              |

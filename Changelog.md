@@ -3,7 +3,7 @@
 ## 1.0.0
 
 **Initial release!**
-- Zoom in by holding `C` (it can be changed in the controls). The key can also toggle the zoom, or do both: tap it to keep the zoom on, or hold it for a quick look
+- Zoom in with `Z` (it can be changed in the controls). Hold it for a quick look, or tap it to keep the zoom on. It can also be set to only hold or only toggle
 - Scroll while zoomed to zoom further in or out
 - Smooth zoom animation, with its own speed and style for zooming in and zooming out
 - Auto Focus: zooms in more on things far away and less on things up close

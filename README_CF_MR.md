@@ -6,7 +6,7 @@ Client side only.
 
 ## Features
 
-- **Zoom Key:** `C` by default (you can change it in the controls, under Telescope). Hold it to zoom, press it to toggle the zoom, or tap it to keep the zoom on and hold it for a quick look.
+- **Zoom Key:** `Z` by default (you can change it in the controls, under Telescope). Hold it for a quick look, or tap it to keep the zoom on until you press it again. It can also be set to only hold or only toggle. A lot of mods, and for example, Xaero's Minimap, uses `Z` as a default key, so change one of the two if you have a mod like that installed.
 - **Scroll to Zoom:** While zoomed, scroll to zoom further in or out instead of changing the hotbar slot.
 - **Smooth Zoom:** Zooming in and zooming out each have their own speed and animation style.
 - **Auto Focus:** Zooms in more on things far away and less on things up close, based on what you're looking at.

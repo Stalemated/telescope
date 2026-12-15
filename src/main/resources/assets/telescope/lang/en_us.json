@@ -13,7 +13,7 @@
     "telescope.option.zoom_mode.value.toggle": "Toggle",
     "telescope.option.zoom_mode.value.tap_or_hold": "Tap or Hold",
     "telescope.option.zoom_amount": "Zoom Amount",
-    "telescope.option.zoom_amount.desc": "How many times closer things look when you zoom in.",
+    "telescope.option.zoom_amount.desc": "How many times closer things look when you zoom in.\n\nWith §6Auto Focus§r, it's only used when there's nothing in sight.",
     "telescope.option.max_zoom": "Maximum Zoom",
     "telescope.option.max_zoom.desc": "The most you can zoom in with the §6scroll wheel§r or §6Auto Focus§r.",
     "telescope.option.auto_focus": "Auto Focus",

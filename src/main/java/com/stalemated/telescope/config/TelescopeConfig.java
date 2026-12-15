@@ -12,9 +12,9 @@ import com.stalemated.telescope.zoom.ZoomMode;
 public class TelescopeConfig {
     @Title("zoom")
     @Comment("HOLD zooms while the key is held. TOGGLE turns the zoom on and off with each press. TAP_OR_HOLD zooms while the key is held, and a quick tap keeps the zoom on until the next press")
-    public ZoomMode zoomMode = ZoomMode.HOLD;
+    public ZoomMode zoomMode = ZoomMode.TAP_OR_HOLD;
 
-    @Comment("How many times closer the view gets when you press the key")
+    @Comment("How many times closer the view gets when you press the key. With Auto Focus, only used when there is nothing in sight")
     @RangeDouble(min = 1.5, max = 50.0, step = 0.5)
     @Format("%.1fx")
     public double zoomAmount = 4.0;
@@ -25,7 +25,7 @@ public class TelescopeConfig {
     public double maxZoom = 20.0;
 
     @Comment("Picks the zoom from the distance to the block or entity you are looking at, so it looks Focus Distance blocks away")
-    public boolean autoFocus = false;
+    public boolean autoFocus = true;
 
     @Comment("With Auto Focus, how many blocks away the target looks after zooming")
     @EnabledIf("autoFocus")
@@ -46,7 +46,7 @@ public class TelescopeConfig {
     @Format("%d%%")
     public int scrollStep = 25;
 
-    @Comment("Starts the next zoom where the scroll wheel left the last one, until the game closes")
+    @Comment("Starts the next zoom where the scroll wheel left the last one, until the game closes. Auto Focus ignores it")
     @EnabledIf("scrollZoom")
     public boolean rememberScrollZoom = false;
 
