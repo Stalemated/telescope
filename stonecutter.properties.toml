@@ -22,8 +22,8 @@ deps.jankson = "1.2.3"
 dev.xaeros_minimap = false
 dev.simplyswords = false
 
-publish.modrinth_id = ""
-publish.curseforge_id = ""
+publish.modrinth_id = "B0dpPPcw"
+publish.curseforge_id = "1874414"
 publish.type = "stable"
 publish.modrinth_environment = "client_only"
 publish.requires = ["s-lib"]
